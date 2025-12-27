@@ -1,0 +1,287 @@
+
+body{
+    background-color: #F7F6FF;
+}
+
+
+.container{
+    width: 1440px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 150px;
+}
+
+.logo-icon {
+    background: #6bc36b;
+    color: #fff;
+    font-weight: bold;
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nachalo{
+display: flex;
+align-items: center;
+text-align: center;
+
+}
+
+ul{
+    display: flex;
+    gap: 60px;
+    list-style: none;
+}
+
+.tt{
+    margin-left: 100px;
+    color: #1DBF73;
+    background-color: white;
+    border-radius: 50px;
+    border: solid white;
+}
+
+.ii{
+background-color: #1DBF73;
+color: white;
+border-radius: 50px;
+border: solid white;
+margin-left: 10px;
+}
+
+span{
+    color: #1DBF73;
+}
+
+.beliy{
+    width: 530px;
+    height: 40px;
+    border-radius: 50px;
+    background-color: #F2F0FE;
+    color: grey;
+    position: relative;
+    padding-left: 10px;
+    padding-top: 20px;
+}
+
+
+
+.zheltiy {
+    width: 135px;
+    height: 35px;
+    border-radius: 50px;
+    background-color: #FBA457;
+    padding-top: 20px;
+    padding-left: 50px;
+    position: absolute;
+    margin-top: -60px;
+    margin-left: 350px;
+    color: white;
+}
+
+
+.seredina{
+    margin-top: 200px;
+    margin-left: 150px;
+}
+
+.hz{
+   display: flex;
+   gap: 10px;
+   margin-top: 20px;
+}
+
+.uu{
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+   margin-top: 20px;
+
+}
+
+.lol{
+    display:flex;
+    gap: 10px;
+    margin-top: 10px;
+   margin-top: 20px;
+
+}
+
+.brawl{
+    gap: 60%;
+    background-color: #F7F6FF;
+    color: black;
+    border: solid grey;
+    border-radius: 50px;
+}
+
+.titi{
+    border: solid #FBA457;
+    border-radius: 50px;
+    color: #FBA457;
+    background-color: #F7F6FF;
+}
+
+.star{
+    position: relative;
+    margin-top: -450px;
+    margin-left: 550px;
+}
+
+.tra{
+    margin-top: 20px;
+}
+
+.beliy{
+    margin-top: 20px;
+}
+
+.ledi{
+    width: 420px;
+    height: 240px;
+    background: #f9fbff;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid #eef1f6;
+}
+
+.haha{
+    width: 44px;
+    height: 44px;
+
+}
+
+h5{
+    position: relative;
+    margin-top: -45px;
+    padding-left: 70px;
+}
+
+.royale{
+    background-color: white;
+    border: solid #1DBF73;
+    color: #1DBF73;
+    width: 400px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.tata{
+    position: relative;
+    margin-top: -30px;
+}
+
+.royal{
+    background-color: #1DBF73;
+    border: solid white;
+    color: white;
+    width: 400px;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.gaga{
+    display: flex;
+    gap: 20px;
+}
+
+
+.jekson{
+    width: 420px;
+    height: 200px;
+    background: #F2F0FE;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid #eef1f6;
+    text-align: center;
+    padding-top: 70px;
+    color: #1DBF73;
+}
+
+
+
+.maykl{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+
+.class{
+    margin-top: 100px;
+}
+
+.xaxa{
+    width: 420px;
+    height: 150px;
+    background: #f9fbff;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid #eef1f6;
+    display: flex;
+}
+
+
+.ratata{
+    width: 150px;
+    height: 150px;
+}
+
+.lala{
+    margin-left: 20px;
+}
+
+.cherno{
+    display: flex;
+    gap: 20px;
+}
+
+.barca{
+    width: 420px;
+    height: 100px;
+    background: #F2F0FE;
+    border-radius: 20px;
+    padding: 24px;
+    border: 1px solid #eef1f6;
+    text-align: center;
+    padding-top: 70px;
+    color: #1DBF73;
+}
+
+.portu{
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.opa{
+    display: flex;
+    gap: 100px;
+    margin-top: 100px;
+}
+
+.qq{
+    font-size: 30px;
+    font-weight: 20px;
+    margin-top: 150px;
+}
+
+
+.konec{
+    display: flex;
+    gap: 200px;
+    margin-top: 200px;
+
+}
+
+ 
